@@ -10,5 +10,10 @@ public class Controllerist {
     public String getdata() {
         return "hello from intellij";
     }
+
+    @GetMapping("/git-test")
+public String gitTest() {
+    return "New method added by teammate!";
+}
 }
 
